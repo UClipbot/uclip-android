@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity android:name="uclip.app.PasteTarget" android:label="便笺 · 粘贴测试" android:windowSoftInputMode="stateAlwaysHidden" android:exported="true" />
+    </application>
+</manifest>

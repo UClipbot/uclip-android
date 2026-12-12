@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">UClip</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#45623b</item>
+        <item name="android:windowBackground">#f4f5ef</item>
+        <item name="android:statusBarColor">#f4f5ef</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#f4f5ef</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
